@@ -57,6 +57,6 @@ jobs:
         with:
           context: .
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/task-frontend:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/task-frontend:1.1
           build-args: |
             REACT_APP_API_URL=http://${{ secrets.BACKEND_IP }}:5000
