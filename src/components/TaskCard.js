@@ -10,9 +10,9 @@ const TaskCard = ({ task, onDelete, onEdit }) => {
         <span><strong>Priority:</strong> {task.priority}</span>
         {task.assignedUser && <span><strong>Assigned to:</strong> {task.assignedUser.name || 'You'}</span>}
       </div>
-      <div style={{ marginTop: '1rem' }}>
-        <button onClick={() => onEdit(task)} style={{ marginRight: '0.5rem', background: '#61afef', border: 'none', padding: '0.4rem 0.8rem', color: 'white', cursor: 'pointer' }}>Edit</button>
-        <button onClick={() => onDelete(task._id)} style={{ background: '#e06c75', border: 'none', padding: '0.4rem 0.8rem', color: 'white', cursor: 'pointer' }}>Delete</button>
+      <div className="mt-3 d-flex gap-2">
+        <button onClick={() => onEdit(task)} className="btn btn-outline-primary btn-sm">Edit</button>
+        <button onClick={() => onDelete(task._id)} className="btn btn-outline-danger btn-sm">Delete</button>
       </div>
     </div>
   );
